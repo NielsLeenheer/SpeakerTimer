@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Speaker Timer",
+    "slug": "speaker-timer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#181b28"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.speakertimer.app",
+      "infoPlist": {
+        "UIBackgroundModes": []
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#181b28"
+      },
+      "package": "com.speakertimer.app"
+    },
+    "plugins": [
+      [
+        "expo-keep-awake"
+      ]
+    ]
+  }
+}
